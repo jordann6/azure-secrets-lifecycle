@@ -21,8 +21,9 @@ jobs:
   # rather than a flag to flip.
   static:
     if: false
-    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@v1
+    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@9061506066bee3e831bd4204909171e2d78c6243 # v1.12.0
     with:
+      guardrails_ref: 9061506066bee3e831bd4204909171e2d78c6243
       terraform_dir: terraform
       # Set once the repo has a baseline committed:
       # checkov_baseline: .checkov.baseline
@@ -39,8 +40,9 @@ jobs:
       contents: read
       id-token: write
       pull-requests: write
-    uses: jordann6/platform-guardrails/.github/workflows/tf-plan.yml@v1
+    uses: jordann6/platform-guardrails/.github/workflows/tf-plan.yml@9061506066bee3e831bd4204909171e2d78c6243 # v1.12.0
     with:
+      guardrails_ref: 9061506066bee3e831bd4204909171e2d78c6243
       terraform_dir: terraform
       aws_role_arn: ""
       aws_region: us-east-2
